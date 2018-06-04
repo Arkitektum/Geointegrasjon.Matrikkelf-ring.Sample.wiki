@@ -3,7 +3,7 @@
 For testmiljø trengs kun Visual Studio. De andre verktøyene er brukt for modellering.
 Gratisversjonen Visual Studio Express skal kunne benyttes, uten at det er testet spesifikt for dette.
 
-**_Programvare_**
+**_Programvare:_**
 * Visual Studio 2015 eller 2017
 * Enterprise Architect: Modellering UML og generering XSD
 * Camunda Modeler: Modellering beslutningstre
