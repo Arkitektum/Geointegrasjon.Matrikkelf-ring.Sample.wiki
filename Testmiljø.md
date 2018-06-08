@@ -11,7 +11,6 @@ Gratisversjonen Visual Studio Express skal kunne benyttes, uten at det er testet
 ## FIKS
 FIKS benyttes for meldinger: SvarUt / SvarInn.
 [FIKS](http://www.ks.no/fagomrader/utvikling/digitalisering/digitaliseringsstrategien/fiks/) er en plattform for digital samhandling i kommunal sektor.
-_Mer Robert Nordan?_
 
 ## TESTKODE
 Koden er skrevet i c# (.NET 4.6.1) med Visual Studio som utviklingsmiljø.
